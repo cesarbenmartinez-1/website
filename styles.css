@@ -1,0 +1,199 @@
+/* css styles */
+
+/* ---------- Home page background ---------- */
+/* ---------- Home page banner ---------- */
+body.home::before,
+body:has(.quarto-about-trestles)::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 460px;
+  background:
+    linear-gradient(to bottom,
+      rgba(255,255,255,0.10) 0%,
+      rgba(255,255,255,0.55) 55%,
+      #ffffff 100%),
+    url("images/oaxaca_centro2.jpg") center 40% / cover no-repeat;
+  filter: saturate(0.75);
+  z-index: -1;
+}
+body.home .quarto-about-trestles,
+body:has(.quarto-about-trestles) .quarto-about-trestles {
+  margin-top: 240px;
+}
+
+/* ---------- Publications ---------- */
+.pub {
+  --half: 340px;                         /* height of each half */
+  display: grid;
+  grid-template-rows: var(--half) var(--half);
+  margin-bottom: 2rem;
+  background: #ffffff;
+  border: 1px solid #e3e6ea;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.2s;
+}
+.pub:hover {
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.09);
+}
+
+/* top half: figure */
+.pub-img {
+  position: relative;
+  background: #ffffff;
+  border-bottom: 1px solid #eceef1;
+  overflow: hidden;
+}
+.pub-img p {
+  margin: 0;
+}
+.pub-img img {
+  position: absolute;
+  inset: 1rem;
+  width: calc(100% - 2rem);
+  height: calc(100% - 2rem);
+  object-fit: contain;
+  cursor: zoom-in;
+  transition: transform 0.25s ease;
+}
+.pub-img img:hover {
+  transform: scale(1.015);
+}
+
+/* bottom half: text */
+.pub-text {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  padding: 1.25rem 2rem;
+}
+.pub-text p {
+  margin-bottom: 0.5rem;
+}
+.pub-text p:has(.pub-abstract) {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to bottom, #000 75%, transparent);
+          mask-image: linear-gradient(to bottom, #000 75%, transparent);
+}
+.pub-text p:last-child {
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+}
+.pub-caption {
+  display: block;
+  font-size: 0.78rem;
+  font-style: italic;
+  color: #6c757d;
+}
+.pub-title {
+  display: block;
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.pub-meta {
+  display: block;
+  font-size: 0.88rem;
+  color: #6c757d;
+}
+.pub-meta a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: #c5cad1;
+  text-underline-offset: 2px;
+}
+.pub-meta a:hover {
+  color: var(--bs-primary);
+  text-decoration-color: currentColor;
+}
+.pub-status {
+  display: inline-block;
+  padding: 0.1rem 0.55rem;
+  margin-left: 0.2rem;
+  font-size: 0.75rem;
+  color: #0c447c;
+  background: #e6f1fb;
+  border-radius: 999px;
+}
+.pub-abstract {
+  display: block;
+  font-size: 0.88rem;
+  color: #444;
+  line-height: 1.55;
+}
+.pub .btn {
+  margin: 0 0.3rem 0 0;
+}
+
+/* Read more / Show less */
+.pub-more {
+  display: none;
+  align-self: flex-start;
+  margin: 0.1rem 0 0.4rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--bs-primary);
+  cursor: pointer;
+}
+.pub-more:hover {
+  text-decoration: underline;
+}
+.pub.has-more .pub-more,
+.pub.expanded .pub-more {
+  display: inline-block;
+}
+.pub.has-more .pub-abstract {
+  cursor: pointer;
+}
+
+/* expanded card */
+.pub.expanded {
+  grid-template-rows: var(--half) auto;
+}
+.pub.expanded .pub-text p:has(.pub-abstract) {
+  flex: none;
+  overflow: visible;
+  -webkit-mask-image: none;
+          mask-image: none;
+}
+
+/* phones: natural heights, full abstract */
+@media (max-width: 768px) {
+  .pub { grid-template-rows: auto auto; }
+  .pub-img img { position: static; width: 100%; height: auto; }
+  .pub-text p:has(.pub-abstract) {
+    overflow: visible;
+    -webkit-mask-image: none;
+            mask-image: none;
+  }
+}
+
+/* ---------- Teaching ---------- */
+.quote {
+  height: 100%;
+  padding: 1rem 1.25rem;
+  background: #f8f9fa;
+  border-left: 3px solid #6c757d;
+  font-style: italic;
+}
+
+
+/* ---------- Research-area tabs ---------- */
+.panel-tabset .nav-link.active,
+.panel-tabset .nav-link[aria-selected="true"] {
+  color: #ffffff !important;
+  background-color: var(--bs-primary) !important;
+  border-color: var(--bs-primary) !important;
+}
+.panel-tabset .nav-link:not(.active):hover {
+  background-color: #f1f3f5;
+}
