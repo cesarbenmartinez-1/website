@@ -1,0 +1,51 @@
+---
+title: "The Extractive Roots of the Commons"
+subtitle: "State Natural Resource Policy and Local Collective Governance in Mexico"
+---
+
+*Book manuscript (tentative title), in preparation.*
+
+## About the book
+
+In this manuscript, I argue that state-led interventions that aim to make societies more legible and
+malleable, particularly the creation and consolidation of regimes of extraction, might lead, under specific circumstances, to stronger local capacity for self-governance. Groups develop their ability to work towards a common objective through the consistent, long-term interactions of their members (the conventional wisdom) and their contact with state extractive regimes (my theoretical proposal). Thus, I posit that the relationship between states and society, by structuring the boundaries of collective action, is fundamental to understand self-governance.
+
+::: {.book-fig}
+![Two Views of Local Institutional Development.](images/pubs/book1.png){.lightbox}
+:::
+
+## The argument
+
+My theory follows four different stages
+
+- **Exposure to extraction leads to the reevaluation of the commons** ...
+- **The reevaluation of the commons, under specific circumstances, leads to societal mobilization and the emergence of collective action needs** ...
+- **In addressing these collective action needs, communities develop or reform their institutions** ...
+
+::: {.book-fig}
+![Geospatial Distribution of Collective Action in Mexico.](images/pubs/book2.png){.lightbox}
+:::
+
+## Evidence
+
+My research approach is multi-methods. The quantitative foundation of the book is a panel of
+approximately 30,330 rural communities from the early 20th century to 2020.
+
+::: {.book-fig}
+![Historical Evidence.](images/pubs/book3.png){.lightbox}
+:::
+
+<!--[<i class="bi bi-list-ol"></i> Table of contents](#toc-book){.btn .btn-outline-secondary .btn-sm data-bs-toggle="collapse"}
+
+::: {#toc-book .collapse .book-toc}
+1. **Introduction.** ...
+2. **Chapter title.** ...
+:::-->
+
+## Related articles
+
+- "The Extractive Origins of Local Resource Governance," *work in progress*. [See publications](publications.qmd)
+
+::: {.book-fig}
+![Fieldwork in Santiago Comaltepec, Oaxaca.](images/pubs/comaltepec.jpg){.lightbox}
+:::

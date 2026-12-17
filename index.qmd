@@ -1,0 +1,43 @@
+---
+title: "César B. Martínez-Álvarez"
+subtitle: "Assistant Professor of Political Science, UC Santa Barbara"
+image: images/headshot.jpg
+body-classes: home
+about:
+  template: trestles
+  image-shape: rounded
+  image-width: 15em
+  links:
+    - icon: file-earmark-text
+      text: CV
+      href: files/cv.pdf
+    - icon: mortarboard
+      text: Google Scholar
+      href: https://scholar.google.com/citations?user=GGgi4YgAAAAJ&hl=en&oi=ao
+    - icon: envelope
+      text: Email
+      href: mailto:you@ucsb.edu
+---
+
+I am an Assistant Professor of Environmental Politics at the University of California, Santa Barbara, focusing on energy and climate politics, collective action, and extractive industries in the Global South, with a focus on Indigenous ecosystem management in Latin America. My research is organized along three main questions:
+
+1. What explains that some groups are more likely to engage in successful trajectories of collective action?
+
+2. What are the political obstacles and opportunities to accelerate the global energy transition away from fossil fuels?
+
+3. What explains the adoption of successful interventions to support societies to adapt to climate change?
+
+I employ a multi-methods approach, which includes quantitative causal inference and qualitative methods. In terms of data, my research employs high-resolution remote sensing imagery, fine-grained administrative records, in-depth interviews, archival sources, and survey data. 
+
+My work has appeared or is forthcoming in the *Journal of Politics* (X2), *Proceedings of the National Academy of Science* (X2), *World Development*, *Journal of Politics of Latin America*, *Journal of Political Institutions and Political Economy*, *Latin American Research Review*, among other outlets.
+
+I am currently completing a book manuscript on how experiences with state-led extraction affect the institutional development of Indigenous forest communities in Mexico.
+
+::: {.contact-box}
+[Contact]{.contact-title}
+
+<i class="bi bi-building"></i> Department of Political Science, UC Santa Barbara\
+<i class="bi bi-door-open"></i> Ellison Hall 3717 \
+<i class="bi bi-geo-alt"></i> Santa Barbara, CA 93106\
+<i class="bi bi-envelope"></i> cbmartinez (at) ucsb.edu
+:::

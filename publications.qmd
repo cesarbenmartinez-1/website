@@ -1,0 +1,495 @@
+---
+title: "Research Papers"
+---
+
+::::: {.panel-tabset .nav-pills}
+
+## Collective Action
+
+### Publications
+
+:::: {.pub}
+::: {.pub-img}
+![](images/pubs/pes.png){.lightbox}
+:::
+
+::: {.pub-text}
+[Years of active PES participation across Mexican communities]{.pub-caption}
+
+[The Evolution of Collective Action]{.pub-title}
+
+[with [Mark Buntaine](https://markbuntaine.com/) · *Journal of Politics*, forthcoming]{.pub-meta}
+
+[Communities given the opportunity to participate in Mexico’s national payment for ecosystem services (PES) program developed long-term trajectories of effective natural resource governance compared to similar communities that were initially rejected. Accepted communities were more likely to continue participating in PES and to engage in other, independent federal programs for natural resource management. The opportunity to participate in PES also led to sustained reductions in deforestation both within PES areas and across the broader community, indicating that collective action practices initiated under PES had wider and longer-lasting effects. Early support for local communities generated enduring trajectories of effective local governance, providing rare evidence about how collective action evolves and persists over decades.]{.pub-abstract}
+
+[<i class="bi bi-file-earmark-pdf"></i> PDF](files/pes.png){.btn .btn-outline-secondary .btn-sm}
+[<i class="bi bi-database"></i> Replication](https://dataverse.harvard.edu/){.btn .btn-outline-secondary .btn-sm}
+:::
+::::
+
+### Working Papers and Work in Progress
+
+:::: {.pub}
+::: {.pub-img}
+![](images/pubs/uief.png){.lightbox}
+:::
+
+::: {.pub-text}
+[Communities Exposed to a Logging Concession in Oaxaca, Mexico]{.pub-caption}
+
+[The Extractive Origins of Local Resource Governance]{.pub-title}
+
+[[Work in Progress]{.pub-status}]{.pub-meta}
+
+[I posit that *extraction regimes* (the set of norms and practices that govern the production of commodities like metals, energy, and timber) represent a distinctive source of local governance capacity-building. These projects change the perceived value of the commons among exposed populations, thus generating incentives for collective action, particularly among communities with strong pre-existing self-government capacity. In contesting extraction, such groups develop novel institutional responses, integrating some of them to their organizational frameworks permanently. I call this the *extraction-driven institutional development theory*. To test it, I study the impacts that the system of industrial logging concessions, established by the Mexican state between the 1940s and the 1970s, had on forest communities. Quantitatively,  I show that rural communities exposed to concessions in the past are much more likely to self-organize to produce timber collectively, but not individually. I also leverage more than 40 in-depth interviews, archival documents, and secondary sources to show evidence consistent with two mechanisms of local normative change: existing institutions could accommodate some collective action dilemmas, leading to *institutional conversion*, but not others, resulting in *institutional layering*. This paper contributes to the literature by showing that external factors can accelerate local institutional change, including the extractive institutions that states create to suppress it]{.pub-abstract}
+
+<!--[<i class="bi bi-file-earmark-pdf"></i> PDF](files/pes.png){.btn .btn-outline-secondary .btn-sm}-->
+:::
+::::
+
+## Extraction and Development
+
+### Publications
+
+:::: {.pub}
+::: {.pub-img}
+![](images/pubs/oil_theft.png){.lightbox}
+:::
+
+::: {.pub-text}
+[Geospatial Distribution of Energy Infrastructure in Mexico]{.pub-caption}
+
+[Oil Theft and Violence in Mexico]{.pub-title}
+
+[[Edgar Franco-Vivanco](https://edgarfrancovivanco.com/), **César B. Martínez-Álvarez**, and
+[Ivan Flores Martínez](https://scholar.google.com/citations?user=XttHwpEAAAAJ&hl=en)]{.pub-meta}
+
+[*Journal of Politics in Latin America* 15 (2): 217–236. 2023.]{.pub-meta}
+
+[Around the world, non-state armed actors have been linked to the illegal extraction of energy resources. This research note explores the case of Mexico. Anecdotal evidence suggests that criminal groups have been gaining control of energy infrastructure across the country. At the same time, oil tapping has been directly associated with criminal violence. Yet, there has not been a systematic effort to causally identify the relationship between illegal extraction and criminal violence. In this research note, we use the exogenous variation in international oil prices—as a measure of potential profits—to assess the effect of access to energy infrastructure on criminal-related violence. Our results show that increases in oil prices are associated with higher levels of homicide rates in municipalities with pipelines and in neighboring municipalities. Specifically, a standard price increase during this period is associated with approximately 20% more homicides per year in municipalities with gasoline pipelines. A locality-level analysis suggests a non-linear distance effect. Finally, we also explore criminal fragmentation as the mechanism connecting access to resources and violence. We find that access to pipelines is associated with higher presence of organized crime groups, but not necessarily with more fragmentation.]{.pub-abstract}
+
+[<i class="bi bi-file-earmark-pdf"></i> PDF](https://doi.org/10.1177/1866802X231176572){.btn .btn-outline-secondary .btn-sm}
+[<i class="bi bi-database"></i> Replication](https://url){.btn .btn-outline-secondary .btn-sm}
+:::
+::::
+
+:::: {.pub}
+::: {.pub-img}
+![](images/pubs/mich.png){.lightbox}
+:::
+
+::: {.pub-text}
+[Geospatial Distribution of Mining Concessions in Michoacan, Mexico]{.pub-caption}
+
+[Diversifying Violence: Mining, Export-Agriculture, and Criminal Governance in Mexico]{.pub-title}
+
+[[Joel Salvador Herrera](https://orcid.org/0000-0002-1869-8764) and **César B. Martínez-Álvarez**]{.pub-meta}
+
+[*World Development* 151: 105769. 2022.]{.pub-meta}
+
+[A growing body of evidence suggests that criminal organizations across the Global South actively exploit natural resources in the communities where they operate with important sociopolitical consequences. In this article, we investigate the case of Mexico where the incursion of criminal groups into the mining and export-agricultural sectors impacts violence at the local level. We propose two mechanisms that explain why criminal groups diversify. First, the war-profit motive suggests that competition and state repression prompt criminal organizations to look for non-traditional sources of incomes and to build up their violence-making capacities. Second, the governance motive suggests that extracting rents from key industries represents a strategy for these organizations to establish territorial control in local communities. Using homicide data from 2007 to 2011, we demonstrate that access to primary sector revenues is associated with higher levels of violence among Mexican municipalities. Using qualitative evidence from Michoacán, we show how the introduction of criminal governance systems to rural areas was a key factor in explaining why criminal groups diversified toward mining and export-agriculture.]{.pub-abstract}
+
+[<i class="bi bi-file-earmark-pdf"></i> PDF](https://doi.org/10.1016/j.worlddev.2021.105769){.btn .btn-outline-secondary .btn-sm}
+[<i class="bi bi-database"></i> Replication](https://url){.btn .btn-outline-secondary .btn-sm}
+[<i class="bi bi-youtube"></i> Video](https://www.youtube.com/watch?v=tEPxtIAlQ6w){.btn .btn-outline-secondary .btn-sm}
+:::
+::::
+
+### Working Papers
+
+:::: {.pub}
+::: {.pub-img}
+![](images/pubs/myanmar.png){.lightbox}
+:::
+
+::: {.pub-text}
+[The Impacts of the Military Coup on Deforestation]{.pub-caption}
+
+[Environmental Consequences of Institutional Breakdowns: Coup in Myanmar]{.pub-title}
+
+[with [Longjiao Yu](https://longjiao-yu.com/)]{.pub-meta}
+
+[[Under Review]{.pub-status}]{.pub-meta}
+
+[Why do authoritarian rulers extract natural resources in some places rather than others? Existing theoretical explanations emphasize lootability and commercial accessibility, which account for which commodities are extracted. We argue that strategic accessibility, or the extent to which natural resources deposits are proximate to and easily seizable by the state, determines where rulers can turn them into revenues. Political shocks, such as regime changes, increase autocrats' demand for quickly fungible income while narrowing the areas they can control, therefore increasing the value of strategically accessible resources. Thus, extraction should concentrate in the state's strategic core in the aftermath of such macro-political events. To test the empirical implications of this argument, we analyze the environmental degradation consequences of the 2021 military coup in Myanmar, specifically tree cover loss, using fine-grained remote sensing data and a difference-in-differences identification strategy. We find that, although national forest loss declined after 2021 relative to the democratic transition period (2016-2020), highly valuable forests near export corridors and strategic infrastructure experienced disproportionately high deforestation immediately after the coup, particularly in areas under firmer junta control. Equally valuable but more isolated forests exhibited no comparable immediate increase. The findings show how control over state institutions and state capacity shape the ecological consequences of extraction and political shocks..]{.pub-abstract}
+
+[<i class="bi bi-file-earmark-pdf"></i> PDF](files/myanmar.pdf){.btn .btn-outline-secondary .btn-sm}
+:::
+::::
+
+:::: {.pub}
+::: {.pub-img}
+![](images/pubs/tren-maya.png){.lightbox}
+:::
+
+::: {.pub-text}
+[The Environmental Impacts of the Mayan Train]{.pub-caption}
+
+[Remote Sensing Reveals Large but Restricted Forest Loss from Mexico's Tren Maya Railway]{.pub-title}
+
+[with [Luke Sanford](https://sanford-lab.github.io/team/) and [Sarah Castle](https://sarahecastle.weebly.com/)]{.pub-meta}
+
+[[Work in Progress]{.pub-status}]{.pub-meta}
+
+[More information available upon request..]{.pub-abstract}
+
+[<i class="bi bi-file-earmark-pdf"></i> PDF](files/tren-maya.pdf){.btn .btn-outline-secondary .btn-sm}
+:::
+::::
+
+## Climate & Energy Politics
+
+### Publications
+
+:::: {.pub}
+::: {.pub-img}
+![](images/pubs/airpollution_jpipe.png){.lightbox}
+:::
+
+::: {.pub-text}
+[Changes in Air Pollution Concentration in Selected Countries]{.pub-caption}
+
+[Political Institutions, Energy Transitions, and Air Quality: Evidence from Global Urban Areas]{.pub-title}
+
+[*Journal of Political Institutions and Political Economy* 5.4: 581-626. 2024.]{.pub-meta}
+
+[What explains that some countries and cities provide more local environmental public goods, such as good air quality, than others? Research in political science has emphasized the relevance of macro-level institutional variables, in particular regime type, to explain urban environmental outcomes. Recently, the global policy efforts to mitigate climate change have transformed energy systems worldwide, therefore affecting one of the key drivers of air pollution. Despite the implications of the energy transition, we know little about its consequences at the local level. In this paper, I study how political and climate-policy changes affect air quality. To do so, I employ data on mortality rates associated with air pollution, proximity to coal infrastructure, and exposure to political regime change for a sample of 12,990 metropolitan areas worldwide. I find that cities in countries that experienced instances of democratization and those located close to retiring coal power plants had substantial decreases in mortality rates associated with particulate matter and nitrogen dioxide. Moreover, I show that the rate of coal infrastructure retirement is associated with the overall climate policy effort of a country. My findings suggest that, in addition to its global implications, the energy transition has crucial local public health impacts, particularly among urban populations; therefore, climate policy is a crucial element to understand variation in local environmental public goods globally.]{.pub-abstract}
+
+[<i class="bi bi-file-earmark-pdf"></i> PDF](files/pes.png){.btn .btn-outline-secondary .btn-sm}
+[<i class="bi bi-database"></i> Replication](https://dataverse.harvard.edu/){.btn .btn-outline-secondary .btn-sm}
+:::
+::::
+
+:::: {.pub}
+::: {.pub-img}
+![](images/pubs/sids.png){.lightbox}
+:::
+
+::: {.pub-text}
+[Climate Public Opinion in the Small-Island Developing States]{.pub-caption}
+
+[How Publics in Small-Island States View Climate Change and International Responses to It]{.pub-title}
+
+[[Matto Mildenberger](https://www.mattomildenberger.com/), [Sara M. Constantino](https://profiles.stanford.edu/sara-constantino),
+[Paasha Mahdavi](https://www.paashamahdavi.com/), [Parrish Bergquist](https://www.parrishbergquist.com/),
+[Gabriel De Roche](https://gabrielderoche.com/), Emma Franzblau,
+**César B. Martínez-Álvarez**, and Ingmar Sturm]{.pub-meta}
+
+[*Proceedings of the National Academy of Sciences* 122 (30): e2415324122. 2025.]{.pub-meta}
+
+[Climate change caused by carbon pollution from the world’s largest economies poses an existential threat to small-island states and territories this century. These places bear virtually no responsibility for climate change but will face sea-level rise, fresh water resource degradation, and intensified storms that will kill or dislocate exposed publics, and damage local economies. To alleviate this crisis, the global community has begun discussing who is responsible for climate mitigation and adaptation costs for those affected by climate change, in addition to continued debates around the distribution of responsibility for climate change. Missing from this analysis, however, are systematic efforts to elicit the preferences and perceptions of publics in these threatened small-island states and territories. Here, we report results from a large-sample (n = 14,710) cross-national survey of publics living in climate-vulnerable states and territories, conducted in June–July 2022. By quota sampling through Facebook’s ad platform, we generate survey samples at the national or territorial level for publics in 55 small-island states, territories, and subnational regions in the South Pacific, Indian Ocean, and Caribbean. We find widespread awareness and concern about the threat posed by climate change and sea-level rise, in contrast to what existing research finds in the Global North. We also find that climate-vulnerable publics believe their home governments, large polluters, and former colonial powers are all responsible for helping to manage the climate crisis, irrespective of these actors’ relative carbon emissions. These findings fill an important gap by depicting climate beliefs among the communities at the frontlines of climate change.]{.pub-abstract}
+
+[<i class="bi bi-file-earmark-pdf"></i> PDF](https://doi.org/10.1073/pnas.2415324122){.btn .btn-outline-secondary .btn-sm}
+[<i class="bi bi-journal-text"></i> Appendix](files/sids-appendix.pdf){.btn .btn-outline-secondary .btn-sm}
+[<i class="bi bi-database"></i> Replication](https://url){.btn .btn-outline-secondary .btn-sm}
+[<i class="bi bi-megaphone"></i> Policy brief](https://www.2035initiative.com/briefs/residents-of-small-island-states-want-all-hands-on-deck.pdf){.btn .btn-outline-secondary .btn-sm}
+:::
+::::
+
+:::: {.pub}
+::: {.pub-img}
+![](images/pubs/cdmx_earth.png){.lightbox}
+:::
+
+::: {.pub-text}
+[The Electoral Impacts of the 2017 Earthquake in CDMX]{.pub-caption}
+
+[Natural Hazards, Social Policy, and Electoral Performance: Evidence from the 2017 Earthquake in Mexico City]{.pub-title}
+
+[**César B. Martínez-Álvarez** and José María Rodríguez-Valadez]{.pub-meta}
+
+[*Latin American Research Review* 58 (2): 299–325. 2023.]{.pub-meta}
+
+[Do large-scale and unexpected events, such as natural disasters, affect elections? This article studies the political dimension of the 19-S earthquake that hit Mexico City in 2017, a few months before the 2018 elections. Using fine-grained geospatial data, the results show that candidates from the city-level incumbent Partido de la Revolución Democrática (PRD) had a small increase in vote share in 2018 compared to the previous election in precincts more exposed to damaged caused by the earthquake (in terms of both distance-based and per capita measures), accounting for the seismic profile and socioeconomic characteristics of the neighborhood. The article shows that the implementation of disaster-recovery policy explains part of this relationship. Moreover, voters were as electorally responsive to a future risk reduction strategy as to a reconstruction credit.]{.pub-abstract}
+
+[<i class="bi bi-file-earmark-pdf"></i> PDF](https://doi.org/10.1017/lar.2023.3){.btn .btn-outline-secondary .btn-sm}
+[<i class="bi bi-database"></i> Replication](https://url){.btn .btn-outline-secondary .btn-sm}
+:::
+::::
+
+:::: {.pub}
+::: {.pub-img}
+![](images/pubs/leaders.png){.lightbox}
+:::
+
+::: {.pub-text}
+[Temporal Trends in Fossil Fuel Subsidies in Selected Countries]{.pub-caption}
+
+[Political Leadership Has Limited Impact on Fossil Fuel Taxes and Subsidies]{.pub-title}
+
+[**César B. Martínez-Álvarez**, [Chad Hazlett](https://chadhazlett.com/),
+[Paasha Mahdavi](https://www.paashamahdavi.com/), and [Michael L. Ross](https://www.michaelross.info/)]{.pub-meta}
+
+[*Proceedings of the National Academy of Sciences* 119 (47): e2208024119. 2022.]{.pub-meta}
+
+[For countries to rapidly decarbonize, they need strong leadership, according to both academic studies and popular accounts. But leadership is difficult to measure, and its importance is unclear. We use original data to investigate the role of presidents, prime ministers, and monarchs in 155 countries from 1990 to 2015 in changing their countries’ gasoline taxes and subsidies. Our findings suggest that the impact of leaders on fossil fuel taxes and subsidies is surprisingly limited and often ephemeral. This holds true regardless of the leader’s age, gender, education, or political ideology. Rulers who govern during an economic crisis perform no better or worse than other rulers. Even presidents and prime ministers who were recognized by the United Nations for environmental leadership had no more success than other leaders in reducing subsidies or raising fuel taxes. Where leaders appear to play an important role—primarily in countries with large subsidies—their reforms often failed, with subsidies returning to prereform levels within the first 12 mo 62% of the time, and within 5 y 87% of the time. Our findings suggest that leaders of all types find it exceptionally hard to raise the cost of fossil fuels for consumers. To promote deep decarbonization, leaders are likely to have more success with other types of policies, such as reducing the costs and increasing the availability of renewable energy.]{.pub-abstract}
+
+[<i class="bi bi-file-earmark-pdf"></i> PDF](https://escholarship.org/uc/item/9js7h10q){.btn .btn-outline-secondary .btn-sm}
+[<i class="bi bi-database"></i> Replication](https://url){.btn .btn-outline-secondary .btn-sm}
+[<i class="bi bi-chat-left-text"></i> Reply to comment](https://doi.org/10.1073/pnas.2302318120){.btn .btn-outline-secondary .btn-sm}
+:::
+::::
+
+:::: {.pub}
+::: {.pub-img}
+![](images/pubs/subsidies.png){.lightbox}
+:::
+
+::: {.pub-text}
+[Global Trends in Fossil Fuel Subsidies, 2000-2015]{.pub-caption}
+
+[Why Do Governments Tax or Subsidize Fossil Fuels?]{.pub-title}
+
+[[Paasha Mahdavi](https://www.paashamahdavi.com/), **César B. Martínez-Álvarez**, and
+[Michael L. Ross](https://www.michaelross.info/)]{.pub-meta}
+
+[*The Journal of Politics* 84 (4): 2123–2139. 2022.]{.pub-meta}
+
+[Governments have long faced pressure to address the climate crisis by increasing taxes on fossil fuels. It is unclear how they have responded. Fossil fuel taxes and subsidies are hard to measure and often hidden in complex policy instruments. We collect and analyze an original high-frequency measure of gasoline taxes and subsidies, covering 157 countries. Our analysis yields three findings: despite rising alarm about climate change, from 2003 to 2015 there was little change in net fuel taxes and subsidies at a global level; these taxes and subsidies appear to be driven by the same fiscal conditions that determine other types of taxes; and reforms are overwhelmingly associated with idiosyncratic country-level conditions. These patterns suggest that fossil fuel taxes are determined by a country’s revenue needs, not its political institutions or environmental commitments. They also have significant implications for debates over policies to reduce greenhouse gas emissions.]{.pub-abstract}
+
+[<i class="bi bi-file-earmark-pdf"></i> PDF](https://escholarship.org/uc/item/4zm8829n){.btn .btn-outline-secondary .btn-sm}
+[<i class="bi bi-database"></i> Replication](https://url){.btn .btn-outline-secondary .btn-sm}
+[<i class="bi bi-link-45deg"></i> Journal](https://doi.org/10.1086/719272){.btn .btn-outline-secondary .btn-sm}
+[<i class="bi bi-megaphone"></i> Policy brief](https://www.2035initiative.com/briefs/political-constraints-are-frustrating-fossil-fuel-tax-and-subsidy-reforms.pdf){.btn .btn-outline-secondary .btn-sm}
+:::
+::::
+
+### Working Papers
+
+:::: {.pub}
+::: {.pub-img}
+![](images/pubs/migration.png){.lightbox}
+:::
+
+::: {.pub-text}
+[Public Opinion on International Migration in the SIDS]{.pub-caption}
+
+[Policy instruments shape migration aspiration in the world’s small-island states]{.pub-title}
+
+[with [Gabriel De Roche](https://gabrielderoche.com)]{.pub-meta}
+
+[[Under Review]{.pub-status}]{.pub-meta}
+
+[The prospective impacts of climate change on human mobility have led governments to consider legal and financial policy responses such as climate visas that facilitate relocation or financial support to help people stay. We fielded a large survey (n=20,286) in 52 small-island states and territories, embedding an experiment that tests how policy instruments shape migration aspiration in climate-vulnerable places. When respondents lack mobility rights, 61% would prefer to leave if given the necessary papers, and adding financial support lowers aspiration to migrate by nine percentage points. This effect is as large among poorer households. Further, concern about climate harms is only associated with migration aspiration when a legal pathway is on offer. Rather than financial and legal supports playing a complementary role, we find that offers of financial support can be a substitute: while migration demand is high but legally gated, financial support can make staying more viable.]{.pub-abstract}
+
+[<i class="bi bi-file-earmark-pdf"></i> PDF](files/sids-migration.pdf){.btn .btn-outline-secondary .btn-sm}
+:::
+::::
+
+:::: {.pub}
+::: {.pub-img}
+![](images/pubs/protected.png){.lightbox}
+:::
+
+::: {.pub-text}
+[The Election of Left-Wing Leaders and Forest Conservation]{.pub-caption}
+
+[Political Ideology and the Conservation of Tropical Forests: Evidence from Left-Wing Politicians and Protected Areas]{.pub-title}
+
+[[Under Review]{.pub-status}]{.pub-meta}
+
+[Tropical deforestation is one of the most pressing global environmental challenges. Nonetheless, we know relatively little about its political causes, particularly the role of political leadership. Conventional wisdom suggests that progressive leaders provide more environmental public goods, particularly stronger climate policy, than those with other ideologies in advanced democracies. Does this occur for other types of public goods in the developing world, for example the conservation of tropical forests? Using fine-grained geospatial data and a difference-in-differences design that leverages country borders and time variation in leader turnover, I show that the election of left-leaning, democratic leaders is associated with a higher probability of designating tropical forests as protected. There is suggestive evidence that it is also correlated with lower rates of tree cover loss. In contrast, the election of right-wing politicians has no statistical relationship with conservation or deforestation. This article contributes to our understanding of the political economy of deforestation and ecosystems conservation by showing that the characteristics of political leaders, in this case their ideology, matter for the protection of tropical forests. Thus, political factors are crucial drivers for the implementation of environmental policies with domestic and international spillovers.]{.pub-abstract}
+
+[<i class="bi bi-file-earmark-pdf"></i> PDF](files/ideology-forests.pdf){.btn .btn-outline-secondary .btn-sm}
+:::
+::::
+
+:::: {.pub}
+::: {.pub-img}
+![](images/pubs/oil-mexico.png){.lightbox}
+:::
+
+::: {.pub-text}
+[Oil Infrastructure in Mexico]{.pub-caption}
+
+[The Electoral Logic of Energy Transitions in Democracies]{.pub-title}
+
+[with [Michael L. Ross](https://www.michaelross.info/)]{.pub-meta}
+
+[[Work in Progress]{.pub-status}]{.pub-meta}
+
+[More information available upon request..]{.pub-abstract}
+
+[<i class="bi bi-file-earmark-pdf"></i> PDF](files/energy-transitions.pdf){.btn .btn-outline-secondary .btn-sm}
+:::
+::::
+
+<!--:::: {.pub}
+::: {.pub-img}
+![](images/pubs/bolivia-fires.png){.lightbox}
+:::
+
+::: {.pub-text}
+[Caption describing the figure]{.pub-caption}
+
+[Fire Encroachment on Bolivia's Public Natural Landscapes]{.pub-title}
+
+[with [Kathryn Baragwanath](https://url), [Fatiq Nadeem](https://url), and [Yifan (Flora) He](https://url)]{.pub-meta}
+
+[[Working Paper]{.pub-status}]{.pub-meta}
+
+[Paste your abstract here.]{.pub-abstract}
+
+[<i class="bi bi-file-earmark-pdf"></i> PDF](files/bolivia-fires.pdf){.btn .btn-outline-secondary .btn-sm}
+:::
+::::-->
+
+:::: {.pub}
+::: {.pub-img}
+![](images/pubs/firewise.png){.lightbox}
+:::
+
+::: {.pub-text}
+[Geospatial Distribution of FireWise Communities in the Western US]{.pub-caption}
+
+[Voluntary Community Programs Change Wildfire Vegetation Management but Not Structure Losses]{.pub-title}
+
+[[Longjiao Yu](https://longjiao-yu.com/), [Sarah Anderson](https://www.seanderson.net/),
+[Sara M. Constantino](https://profiles.stanford.edu/sara-constantino), **César B. Martínez-Álvarez**,
+[Gabrielle Wong-Parodi](https://profiles.stanford.edu/209361), and [Mark T. Buntaine](https://markbuntaine.com/)]{.pub-meta}
+
+[[Work in Progress]{.pub-status}]{.pub-meta}
+
+[More information available upon request.]{.pub-abstract}
+
+[<i class="bi bi-file-earmark-pdf"></i> PDF](files/firewise.pdf){.btn .btn-outline-secondary .btn-sm}
+:::
+::::
+
+## Essays and Policy Writing
+
+:::: {.pub}
+::: {.pub-img}
+![](images/pubs/forest.png){.lightbox}
+:::
+
+::: {.pub-text}
+[]{.pub-caption}
+
+[Using Distributional Politics to Understand Global Progress on Ecosystem Conservation]{.pub-title}
+
+[[Luke Sanford](https://sanford-lab.github.io/team/) and **César B. Martínez-Álvarez**]{.pub-meta}
+
+[*IGCC Essay Series on Climate Change, Green Backlash, and Democracy*. University of California Institute on Global Conflict and Cooperation. 2025.]{.pub-meta}
+
+[Paste your abstract here.]{.pub-abstract}
+
+[<i class="bi bi-file-earmark-pdf"></i> PDF](https://escholarship.org/uc/item/2tm2g72j){.btn .btn-outline-secondary .btn-sm}
+:::
+::::
+
+:::: {.pub}
+::: {.pub-img}
+![](images/pubs/oil.png){.lightbox}
+:::
+
+::: {.pub-text}
+[]{.pub-caption}
+
+[China–Kazakhstan Energy Trade Relations]{.pub-title}
+
+[**César B. Martínez-Álvarez**]{.pub-meta}
+
+[*Journal of International Affairs* 69 (1): 57–69. 2015.]{.pub-meta}
+
+[While China’s interest in securing energy resources has garnered much attention in
+the media lately, its approach to energy security is nothing new, at least in regards to
+its Central Asian neighbors. The People’s Republic of China (PRC) has always had
+several interests in common with these Central Asian neighbors, especially dealing with
+migration, trade, and ideological extremism. Still, its focus on developing stronger energy
+relationships with these neighbors has gathered momentum over the last two decades,
+especially as the economy has liberalized and emphasis has shifted away from self-
+reliance to ensuring affordable and stable supply of energy to meet China’s burgeoning
+demand. In particular, since 1997 China has given increasingly focused support to its
+national oil companies to develop strong linkages with their counterparts in Kazakhstan,
+bolstered by elevated government-to-government ties between the two countries. Chinese
+expansion into Kazakh oil fields reflects not only the PRC’s interest in maintaining
+energy security but also its desire to strengthen relations between China’s western regions
+and Kazakhstan as well as to tighten the economic linkages between China’s Xianjiang
+region and its own coast. In so doing, the PRC is attempting to strike a delicate balance
+between coordination with Russia on strategic and security issues and competing with
+Putin’s new Russia for influence in Central Asia.]{.pub-abstract}
+
+[<i class="bi bi-file-earmark-pdf"></i> PDF](https://www.jstor.org/stable/26494337){.btn .btn-outline-secondary .btn-sm}
+:::
+::::
+
+## Other Topics
+
+:::: {.pub}
+::: {.pub-img}
+![](images/pubs/mexico-geopolitica.png){.lightbox}
+:::
+
+::: {.pub-text}
+[]{.pub-caption}
+
+[La geopolítica de México y sus efectos en la seguridad nacional, 1820–2012]{.pub-title}
+
+[**César B. Martínez-Álvarez** and Humberto Garza Elizondo]{.pub-meta}
+
+[*Foro Internacional* 53 (1): 57–106. 2013. In Spanish.]{.pub-meta}
+
+[Ante el regreso de la política del poder en el escenario internacional y la revaloración de los estudios basados en las características territoriales de un país, es relevante preguntarse: ¿Cuál es la situación geopolítica de México y cuáles son las consecuencias de la misma para la seguridad nacional? Para responder esta pregunta, se hace una revisión de los conceptos básicos de la geopolítica, para después aplicarlos al caso mexicano; más adelante, se analizan los cambios regionales en distintas etapas históricas del país y los efectos que éstos tienen en el origen y alcances de las amenazas a su seguridad nacional.]{.pub-abstract}
+
+[<i class="bi bi-file-earmark-pdf"></i> PDF](https://www.jstor.org/stable/XXXXXXXX){.btn .btn-outline-secondary .btn-sm}
+:::
+::::
+
+:::: {.pub}
+::: {.pub-img}
+![](images/pubs/russia-china.png){.lightbox}
+:::
+
+::: {.pub-text}
+[]{.pub-caption}
+
+[La asociación estratégica entre Rusia y China de 2000 a 2011: afirmación de la multipolaridad, seguridad regional y cooperación económica]{.pub-title}
+
+[**César B. Martínez-Álvarez** and Humberto Garza Elizondo]{.pub-meta}
+
+[*Foro Internacional* 51 (4): 636–668. 2011. In Spanish.]{.pub-meta}
+
+[Between 2000 and 2011, Russia and China bolstered their strategic partnership. Their principal motive is a shared lack of trust in the United States, since Washington's global strategy as fostered a growing sense of being under threat from both countries. Political convergence (on a bilateral level and in international organizations, especially the UN) and military collaboration have been the two most important manifestations of this reinforcement of China-Russia links. To this may be added cooperation on regional security matters (in Central Asia and the Pacific Rim countries) and the notable increase in trade and financial transactions between the two nations.]{.pub-abstract}
+
+[<i class="bi bi-file-earmark-pdf"></i> PDF](https://www.jstor.org/stable/23608359){.btn .btn-outline-secondary .btn-sm}
+:::
+::::
+
+:::::
+
+```{=html}
+<script>
+(function () {
+  function check() {
+    document.querySelectorAll('.pub:not(.expanded)').forEach(function (card) {
+      var abs = card.querySelector('.pub-abstract');
+      if (!abs || card.offsetParent === null) return;
+      var box = abs.closest('p');
+      card.classList.toggle('has-more', box.scrollHeight > box.clientHeight + 4);
+    });
+  }
+  document.querySelectorAll('.pub-abstract').forEach(function (abs) {
+    var card = abs.closest('.pub');
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'pub-more';
+    btn.innerHTML = 'Read more <i class="bi bi-chevron-down"></i>';
+    abs.closest('p').after(btn);
+    function toggle() {
+      if (!card.classList.contains('has-more') && !card.classList.contains('expanded')) return;
+      var open = card.classList.toggle('expanded');
+      btn.innerHTML = open
+        ? 'Show less <i class="bi bi-chevron-up"></i>'
+        : 'Read more <i class="bi bi-chevron-down"></i>';
+    }
+    btn.addEventListener('click', toggle);
+    abs.addEventListener('click', toggle);
+  });
+  window.addEventListener('load', check);
+  window.addEventListener('resize', check);
+  document.addEventListener('shown.bs.tab', check);
+  check();
+})();
+</script>
+```

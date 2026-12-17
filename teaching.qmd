@@ -1,0 +1,104 @@
+---
+title: "Teaching"
+---
+
+I teach undergraduate- and graduate-level courses on environmental politics
+and justice and political methodology.
+
+:::: {.panel-tabset}
+
+## Graduate
+
+::: {.panel-tabset}
+
+### POLS 207: Advanced Political Research Methods
+
+*PhD seminar · Spring 2026*
+
+The main objective of this course, the third in the quantitative methodological
+sequence offered by the Political Science Department, is to introduce students
+to the design-based framework for causal inference in political science, with
+strong emphasis on research design (as opposed to statistical modeling) as the
+core foundation of credible causal claims. The learning goals of this class
+are: (1) students will learn how to think about social science research from a
+design perspective, with particular attention to the assumptions required to
+make causal claims; (2) students will be able to evaluate and critique the
+methodological decisions of academic research in political science; and (3)
+students will learn practical tools to apply these methods to their own
+research and to understand the advantages and disadvantages of different
+empirical strategies. The course covers core methods such as experiments,
+matching, regression, difference-in-differences, instrumental variables, and
+regression discontinuity, among others.
+
+[<i class="bi bi-file-earmark-pdf"></i> Syllabus](files/syllabi/pols207.pdf){.btn .btn-outline-secondary .btn-sm}
+[<i class="bi bi-github"></i> Course materials](https://github.com/...){.btn .btn-outline-secondary .btn-sm}
+
+### POLS 594GS: The Politics of Land
+
+*PhD seminar · Fall 2026*
+
+The control, access, ownership, and use of land have shaped politics for
+centuries, from the formation of the first states to the twenty-first century.
+The main goal of this graduate seminar is to introduce students to the
+different theoretical and empirical approaches to studying the political
+dimension of land. The course is divided into four broad frameworks. The first
+studies land as a strategic resource: control over specific territories has
+been one of the keystones of state formation, as well as a source of
+inter-state conflict and the dispossession of local and Indigenous communities
+throughout history. During the first two weeks, we will analyze how the
+expansion of territorial states has shaped the formation of the international
+system and domestic politics, as well as its impacts on vulnerable
+populations. Second, land ownership is a key element in the political identity
+of individuals and groups; in this section, we will analyze the formation and
+relevance of social and political movements centered on land rights, both
+individual and collective. Third, land is a valuable political resource that
+governments (re)distribute to obtain electoral and other political advantages;
+here, we will focus on the causes and impacts of the redistribution of land and
+the allocation of inputs for land use, from land titles to agricultural
+machinery. Finally, land holds intrinsic ecological value. Although groups and
+governments have recognized the environmental importance of land for
+centuries, only recently has conservation become a relevant policy goal. In the
+last section of the course, we will analyze why some countries and regions are
+much more active in preserving their ecosystems than others, as well as the
+challenges to effective and equitable conservation.
+
+[<i class="bi bi-file-earmark-pdf"></i> Syllabus](files/syllabi/pols594gs.pdf){.btn .btn-outline-secondary .btn-sm}
+<!-- [<i class="bi bi-github"></i> Course materials](https://github.com/...){.btn .btn-outline-secondary .btn-sm} -->
+
+:::
+
+## Undergraduate
+
+::: {.panel-tabset}
+
+### POLS 106EJ: Climate Politics and Justice
+
+*Undergraduate course · Winter 2027*
+
+The main objective of this course is to study the political dynamics
+associated with climate justice, particularly adaptation to the impacts of
+climate change. Societal inequalities and unequal access to resources cut
+across the origins and consequences of climate change. Individuals and groups
+contribute to the problem to different degrees; moreover, some are more
+vulnerable and have less capacity to adapt than others. Although governments
+can address some of these issues, they rarely prioritize climate adaptation.
+In this course, we will explore why this is the case and what its justice
+implications are. Climate adaptation justice is, in essence, a political
+problem, as it involves political actors, institutions, and behaviors.
+Inequalities in exposure and adaptive capacity are created historically;
+similarly, decisions about where and when to spend public funds on disaster
+relief and prevention are inherently political. To study these issues,
+students will engage in a quarter-long negotiation to produce a city-wide
+adaptation plan.
+
+[<i class="bi bi-file-earmark-pdf"></i> Syllabus](files/syllabi/pols106ej.pdf){.btn .btn-outline-secondary .btn-sm}
+<!-- [<i class="bi bi-github"></i> Course materials](https://github.com/...){.btn .btn-outline-secondary .btn-sm} -->
+
+:::
+
+::::
+
+## Mentoring
+
+I supervise PhD students in comparative politics and direct the department's
+honors program.

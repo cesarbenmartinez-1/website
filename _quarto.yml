@@ -1,0 +1,26 @@
+project:
+  type: website
+  resources:
+    - files/
+    - images/
+
+website:
+  title: "César B. Martínez-Álvarez"
+  navbar:
+    left:
+      - text: Research Papers
+        href: publications.qmd
+      - text: Book
+        href: book.qmd
+      - text: Teaching
+        href: teaching.qmd
+      - text: CV
+        href: files/cv.pdf
+    right:
+      - icon: envelope
+        href: mailto:cbmartinez@ucsb.edu
+
+format:
+  html:
+    theme: flatly
+    css: styles.css
